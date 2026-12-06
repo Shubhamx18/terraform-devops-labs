@@ -1,0 +1,8 @@
+tfplan
+*.tfplan
+*.tfstate
+*.tfstate.*
+*.plan.json
+.terraform/
+__pycache__/
+*.pyc

@@ -1,0 +1,55 @@
+{
+  "format_version": "1.2",
+  "resource_changes": [
+    {
+      "address": "aws_s3_bucket.logs",
+      "change": {
+        "actions": [
+          "create"
+        ],
+        "after": {
+          "bucket": "demo-example"
+        }
+      }
+    },
+    {
+      "address": "aws_security_group.web",
+      "change": {
+        "actions": [
+          "update"
+        ],
+        "after": {
+          "name": "demo"
+        }
+      }
+    },
+    {
+      "address": "aws_instance.legacy",
+      "change": {
+        "actions": [
+          "delete",
+          "create"
+        ],
+        "before": {
+          "id": "dummy"
+        }
+      }
+    },
+    {
+      "address": "aws_iam_role.old",
+      "change": {
+        "actions": [
+          "delete"
+        ]
+      }
+    },
+    {
+      "address": "aws_vpc.primary",
+      "change": {
+        "actions": [
+          "no-op"
+        ]
+      }
+    }
+  ]
+}
